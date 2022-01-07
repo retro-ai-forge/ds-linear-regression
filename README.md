@@ -7,6 +7,7 @@ In this Repository you can find Jupyter Notebooks that you should work on togeth
 Please make sure you have forked the repo and set up a new virtual environment. For this purpose you can use the following commands:
 
 ```sh
+pyenv local 3.9.4
 python -m venv .venv
 source .venv/bin/activate
 pip install --upgrade pip
