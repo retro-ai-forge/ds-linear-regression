@@ -1,6 +1,10 @@
 # Linear Regression
 
-In this Repository you can find Jupyter Notebooks that you should work on together as Pair-Programmers.
+This repository will cover various topics related to linear regression:
+* Simple and multiple linear regression with scikit-learn
+* Simple and multiple linear regression with statsmodels
+* Limitations of Linear Regression
+* Interacting with Categorical Variables
 
 ## Environment 
 
@@ -28,12 +32,6 @@ unzip data.zip
 ## Objectives 
 
 At the end of this repo you should
-* have an understanding of linear regression for explanatory analysis.
-* know how to use the statsmodel library for OLS.
+* know how to use scikit-learn to train a linear regression model.
 * have an understanding of the usage and limitations of linear regression.
-
-This repo covers:
-* OLS - univariate
-* OLS - multivariate
-* Limitations of Linear Regression
-* Interacting with Categorical Variables
+* know how to use the statsmodels library for OLS.
