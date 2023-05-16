@@ -11,7 +11,7 @@ This repository will cover various topics related to linear regression:
 Please make sure you have forked the repo and set up a new virtual environment. For this purpose you can use the following commands:
 
 ```sh
-pyenv local 3.9.8
+pyenv local 3.11.3
 python -m venv .venv
 source .venv/bin/activate
 pip install --upgrade pip
