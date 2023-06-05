@@ -135,3 +135,6 @@ __MACOSX
 
 # vscode Stuff
 .vscode
+
+# Folder for data
+data/
