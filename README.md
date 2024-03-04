@@ -1,3 +1,4 @@
+[![Shipping files](https://github.com/neuefische/ds-linear-regression/actions/workflows/workflow-02.yml/badge.svg?branch=main&event=workflow_dispatch)](https://github.com/neuefische/ds-linear-regression/actions/workflows/workflow-02.yml)
 # Linear Regression
 
 This repository will cover various topics related to linear regression:
