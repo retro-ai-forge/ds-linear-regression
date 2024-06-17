@@ -36,7 +36,7 @@ The added [requirements file](requirements.txt) contains all libraries and depen
     pyenv local 3.11.3
     python -m venv .venv
     .venv\Scripts\Activate.ps1
-    pip install --upgrade pip
+    python.exe -m pip install --upgrade pip
     pip install -r requirements.txt
     ```
 
@@ -45,17 +45,10 @@ The added [requirements file](requirements.txt) contains all libraries and depen
     pyenv local 3.11.3
     python -m venv .venv
     source .venv/Scripts/activate
-    pip install --upgrade pip
+    python.exe -m pip install --upgrade pip
     pip install -r requirements.txt
     ```
 
-    **`Note:`**
-     If you encounter an error when trying to run `pip install --upgrade pip`, try using the following command:
-
-    ```Bash
-    python.exe -m pip install --upgrade pip
-    ```
-    
 ## Data
 
 The datasets for the notebooks are stored in the `data.zip` folder. To unzip the data folder directly in the terminal run
