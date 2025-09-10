@@ -55,7 +55,7 @@ jobs:
           python --version
           python -m venv .venv
           source .venv/bin/activate
-          python -m pip install --upgrade pip
+          python -m pip install --upgrade pip setuptools wheel
           pip list
           if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
           echo "$LOG_SETUP Dependencies installed."
@@ -108,7 +108,7 @@ jobs:
           python --version
           python -m venv .venv
           source .venv/Scripts/activate
-          python -m pip install --upgrade pip
+          python -m pip install --upgrade pip setuptools wheel
           pip list
           if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
           echo "$LOG_SETUP Dependencies installed."
@@ -169,7 +169,7 @@ jobs:
           echo "$LOG_SETUP Python + venv setup (Linux/macOS style)"
           python -m venv .venv
           source .venv/bin/activate
-          python -m pip install --upgrade pip
+          python -m pip install --upgrade pip setuptools wheel
           pip list
           if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
           echo "$LOG_SETUP Dependencies installed."
@@ -229,7 +229,7 @@ jobs:
           echo "$LOG_SETUP Python + venv setup (Linux/macOS style)"
           python -m venv .venv
           source .venv/bin/activate
-          python -m pip install --upgrade pip
+          python -m pip install --upgrade pip setuptools wheel
           pip list
           if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
           echo "$LOG_SETUP Dependencies installed."
